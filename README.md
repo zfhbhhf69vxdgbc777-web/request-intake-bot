@@ -1,5 +1,5 @@
 # request-intake-bot# Request Intake Bot (Training Version v1)
-
+![Workflow](workflow.png)
 A Telegram bot built with n8n and the OpenAI API that receives work requests
 for a creative team, checks them, asks for missing details, and sends complete
 requests to the right team.
